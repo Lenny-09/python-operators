@@ -1,4 +1,5 @@
-x=10
-y=3
+x=11
+y=10
 print(x%y)#modulus
 print(x//y)#floor division
+print(x>y)
